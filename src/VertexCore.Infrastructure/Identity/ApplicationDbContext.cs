@@ -1,6 +1,5 @@
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
-using VertexCore.Domain.Entities;
 
 namespace VertexCore.Infrastructure.Identity
 {
@@ -12,10 +11,6 @@ namespace VertexCore.Infrastructure.Identity
      **/
     public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : IdentityDbContext<AppUser>(options)
     {
-
-        public DbSet<Product> Products { get; set; }
-        public DbSet<Order> Orders { get; set; }
-        public DbSet<OrderItem> OrderItems { get; set; }
 
         /**
          * This method is used to configure the model for the identity context.

@@ -18,4 +18,8 @@
     <ProjectReference Include="..\VertexCore.Domain\VertexCore.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Configuration\EntityConfigurations\" />
+  </ItemGroup>
+
 </Project>
