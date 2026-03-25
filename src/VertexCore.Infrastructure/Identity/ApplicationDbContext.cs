@@ -11,6 +11,7 @@ namespace VertexCore.Infrastructure.Identity
      **/
     public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : IdentityDbContext<AppUser>(options)
     {
+        public DbSet<Domain.Entities.EmployeeRequest> EmployeeRequest { get; set; }
 
         /**
          * This method is used to configure the model for the identity context.
